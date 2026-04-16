@@ -1,2 +1,3 @@
-"full_name": "Dumsol/mcino-Introduction-to-Git-and-GitHub",
-"fork": true,
+$ curl -s https://api.github.com/repos/Dumsol/github-final-project | grep -E "full_name|fork"
+  "full_name": "Dumsol/github-final-project",
+  "fork": true,

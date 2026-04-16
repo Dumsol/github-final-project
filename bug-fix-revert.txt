@@ -1,3 +1,4 @@
 $ curl -s https://api.github.com/repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pulls | grep -E "html_url|full_name"
   "html_url": "https://github.com/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pull/123",
-  "full_name": "Dumsol/github-final-project",
+  "base": { "repo": { "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub" } },
+  "head": { "repo": { "full_name": "Dumsol/github-final-project" } },
